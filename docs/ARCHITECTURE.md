@@ -1,4 +1,4 @@
-# AgentDeck 系统架构设计文档
+# AgentDeck 系统架构
 
 > **版本**：v1.0-draft  
 > **目标平台**：Debian 13 (x86_64) 服务端 + iOS Safari / PWA 移动端  
